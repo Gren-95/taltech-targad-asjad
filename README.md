@@ -1,18 +1,18 @@
 # Targad asjad
 
-[![GitHub Pages](https://github.com/Gren-95/targad-asjad/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Gren-95/targad-asjad/actions/workflows/pages/pages-build-deployment)
-[![Live site](https://img.shields.io/badge/live-gren--95.github.io%2Ftargad--asjad-2563eb?logo=github)](https://gren-95.github.io/targad-asjad/)
+[![GitHub Pages](https://github.com/Gren-95/taltech-targad-asjad/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/Gren-95/taltech-targad-asjad/actions/workflows/pages/pages-build-deployment)
+[![Live site](https://img.shields.io/badge/live-gren--95.github.io%2Ftargad--asjad-2563eb?logo=github)](https://gren-95.github.io/taltech-targad-asjad/)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-none-lightgrey)
 ![Language](https://img.shields.io/badge/language-Estonian-0072CE)
-![Last commit](https://img.shields.io/github/last-commit/Gren-95/targad-asjad)
+![Last commit](https://img.shields.io/github/last-commit/Gren-95/taltech-targad-asjad)
 
 A single-page website about smart homes ("Targad asjad" means "smart things" in Estonian): what a smart home is, which sensors it uses, and how they work. Built with HTML and Tailwind CSS only, without any JavaScript.
 
-**Live site:** https://gren-95.github.io/targad-asjad/
+**Live site:** https://gren-95.github.io/taltech-targad-asjad/
 
-[![Interactive image of the smart home model with clickable sensors](.github/preview.png)](https://gren-95.github.io/targad-asjad/#pilt)
+[![Interactive image of the smart home model with clickable sensors](.github/preview.png)](https://gren-95.github.io/taltech-targad-asjad/#pilt)
 
 ## Features
 
